@@ -1,0 +1,2 @@
+# SaaS Admin Dashboard & Analytics
+A SaaS dashboard for HVAC company featuring real-time analytics and role-based user management. (Integrated with Next.js, Node.js, Supabase, Vercel, AI, and ShadCN/UI).
